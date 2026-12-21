@@ -10,8 +10,11 @@ The project examines Spotify's most popular tracks as of July 2025, combining ar
 
 Help marketing teams make more informed music selections for advertising campaigns by providing an overview of popular artists, genres, and track characteristics.
 
-<img width="1517" height="855" alt="SpotifyTop10ArtistsOverview" src="https://github.com/user-attachments/assets/c09eb501-5703-4190-a3d6-062fe5914262" />
-<img width="1515" height="854" alt="SpotifyTop10TracksInsights" src="https://github.com/user-attachments/assets/70d755bd-31f8-4bbb-91ee-6bedc599c515" />
+
+<img width="1535" height="866" alt="SpotifyTop10ArtistsOverview" src="https://github.com/user-attachments/assets/905b8445-ea56-4153-a91e-8647bd4535cc" />
+<img width="1535" height="866" alt="SpotifyTop10TracksInsights" src="https://github.com/user-attachments/assets/cae7e666-a412-4b73-a472-14b4bce5eaa8" />
+
+
 
 ## Dashboard Features
 
